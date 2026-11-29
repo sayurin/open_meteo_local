@@ -84,6 +84,7 @@ This integration uses the following condition mapping:
 
 The `snowy-rainy` condition highlights possible icing; freezing drizzle or rain does not necessarily mean snow is falling.
 
+<!-- ha-marketplace:exclude-start -->
 ## Installation
 
 [![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=sayurin&repository=open_meteo_local&category=integration)
@@ -91,6 +92,7 @@ The `snowy-rainy` condition highlights possible icing; freezing drizzle or rain 
 1. Select the button above, or go to **Settings → Marketplace** and search for **Open-Meteo Enhanced**.
 2. Select **Install**, review the version, and confirm.
 3. Follow the setup flow to select a zone. If Home Assistant requests a restart, restart it before configuring the integration.
+<!-- ha-marketplace:exclude-end -->
 
 ## Prerequisites
 
