@@ -1832,7 +1832,7 @@ dev = [
 requires-dist = [
     { name = "codespell", marker = "extra == 'dev'" },
     { name = "mypy", marker = "extra == 'dev'" },
-    { name = "openmeteo-sdk", marker = "extra == 'dev'", specifier = "==1.30.0" },
+    { name = "openmeteo-sdk", marker = "extra == 'dev'", specifier = "==1.31.1" },
     { name = "pre-commit-hooks", marker = "extra == 'dev'" },
     { name = "prek", marker = "extra == 'dev'" },
     { name = "pytest-cov", marker = "extra == 'dev'" },
@@ -1843,14 +1843,14 @@ provides-extras = ["dev"]
 
 [[package]]
 name = "openmeteo-sdk"
-version = "1.30.0"
+version = "1.31.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "flatbuffers" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/60/c2/0e813c57c380d87547ddd05f0f83cffc087dc5407afcee1bf045e1e12243/openmeteo_sdk-1.30.0.tar.gz", hash = "sha256:9b643ce593a557eddc880f8526da9c3700ef96f4388e6f43b5e2cadb6d92cff4", size = 13311, upload-time = "2026-10-30T15:31:52.179Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/55/94/519548eb4b3aeabe8166e5cefa6d10c48fc9cbf269c6c1cb4e522c23c2a0/openmeteo_sdk-1.31.1.tar.gz", hash = "sha256:fab920d9be9f2c7759dda7b51c235c97ceee8bef70adac85107da8d7913ae50a", size = 13387, upload-time = "2026-11-23T15:33:30.146Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/8f/3b/f205b41b0eda5c22f642d3aae8f233d5693a5a15e708177e6d42593c8e5b/openmeteo_sdk-1.30.0-py3-none-any.whl", hash = "sha256:59df0e8ded1dff6d1a024de41a685c411f435c47270b774fffd23c023e990fd1", size = 20493, upload-time = "2026-10-30T15:31:51.05Z" },
+    { url = "https://files.pythonhosted.org/packages/35/29/3a5ad7f4be05e865d66a9e270f16ed39f3f22dcd152e882eac491166e9ab/openmeteo_sdk-1.31.1-py3-none-any.whl", hash = "sha256:f54942c4f94eb78f4e8ad554a1c115b21074eae9040b1d36bad1f371b9c7a0c8", size = 20508, upload-time = "2026-11-23T15:33:29.322Z" },
 ]
 
 [[package]]
