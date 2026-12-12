@@ -1,6 +1,6 @@
 {
   "name": "Open-Meteo Enhanced",
-  "homeassistant": "2026.11.0",
+  "homeassistant": "2026.12.2",
   "zip_release": true,
   "filename": "open_meteo_local.zip"
 }
