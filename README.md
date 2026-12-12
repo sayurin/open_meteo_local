@@ -96,7 +96,7 @@ The `snowy-rainy` condition highlights possible icing; freezing drizzle or rain 
 
 ## Prerequisites
 
-- Home Assistant 2026.11.0 or later
+- Home Assistant 2026.12.2 or later
 - Internet access to reach the [Open-Meteo API](https://open-meteo.com/) — no account or API key required
 - At least one zone configured in Home Assistant to use as the weather location (**Settings → Areas, labels & zones**)
 
@@ -143,6 +143,12 @@ Make sure day/night awareness is working by checking that the zone's coordinates
 ## Removing the Integration
 
 In **Settings → Marketplace**, open **Open-Meteo Enhanced** and select **⋮ → Uninstall**. If it is still configured, the Marketplace offers to remove its setup as well.
+
+<!-- ha-marketplace:exclude-start -->
+## Development dependency security
+
+As a temporary workaround for the unpatched `orjson` vulnerabilities, the uv development environment excludes `orjson`. Home Assistant 2026.12.2 supplies the patched `meteorjson` fork and a compatibility shim for `orjson` imports. The excluded package remains a declared dependency of Home Assistant and some of its dependencies.
+<!-- ha-marketplace:exclude-end -->
 
 ## Acknowledgments
 
