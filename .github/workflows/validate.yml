@@ -50,7 +50,7 @@ jobs:
       - uses: astral-sh/setup-uv@v10.4.2
         with:
           version: 0.13.1
-      - uses: sayurin/integration-ci/audit@10c17df1c3af9b2a0295a2b6785e109d7f4f39d2
+      - uses: sayurin/integration-ci/audit@main
 
   workflow-check:
     runs-on: ubuntu-latest
@@ -58,7 +58,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
-      - uses: sayurin/integration-ci/workflow-check@10c17df1c3af9b2a0295a2b6785e109d7f4f39d2
+      - uses: sayurin/integration-ci/workflow-check@main
 
   validate-hacs:
     runs-on: ubuntu-latest
