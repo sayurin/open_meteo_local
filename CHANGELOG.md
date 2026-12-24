@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.8](https://github.com/sayurin/open_meteo_local/compare/v0.1.7...v0.1.8) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** mitigate orjson vulnerabilities in development ([#62](https://github.com/sayurin/open_meteo_local/issues/62)) ([cfd0a7c](https://github.com/sayurin/open_meteo_local/commit/cfd0a7cec998a9a2e1b5d844006dc13f539d7eb1))
+
 ## [0.1.7](https://github.com/sayurin/open_meteo_local/compare/v0.1.6...v0.1.7) (2026-11-21)
 
 
